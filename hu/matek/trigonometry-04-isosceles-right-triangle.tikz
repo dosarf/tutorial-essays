@@ -1,0 +1,57 @@
+﻿\begin{tikzpicture}[thick,scale=1.0,rotate=0]
+
+\newcommand{\pl}{5}
+
+\newcommand{\pba}{8}
+\newcommand{\pbb}{6}
+\newcommand{\pbc}{10}
+
+\newcommand{\pa}{4}
+\newcommand{\pb}{3}
+\newcommand{\pc}{5}
+
+
+\coordinate (A) at (-\pl, 0);
+\coordinate (B) at (\pl, 0);
+\coordinate (C) at (0, \pl);
+
+
+\coordinate (D) at (0, 0);
+\coordinate (E) at (0 + \pa, 0);
+\coordinate (F) at (0 + \pa, 0 + \pb);
+
+%
+% equliateral triangle
+%
+\draw
+  (A)
+   -- (B) node[midway,below]{$c=\sqrt{2}$}
+   -- (C) node[midway,above right]{1}
+   -- (A) node[midway,above left]{1}
+  -- cycle;
+
+\draw
+  (A)
+  -- (-3.5, 0) arc [start angle=0, end angle=45, radius=1.5]
+ -- cycle;
+
+\draw (A) + (0.5, 0.1) node [above right] {45°};
+
+
+\draw
+  (B)
+  -- (3.5, 0) arc [start angle=180, end angle=135, radius=1.5]
+ -- cycle;
+
+\draw (B) + (-0.5, 0.1) node [above left] {45°};
+
+
+\draw
+  (C)
+  --++ (-0.7, -0.7) 
+  --++ (0.7, -0.7)
+  --++ (0.7, 0.7)
+  ;
+
+
+\end{tikzpicture}

@@ -1,0 +1,34 @@
+﻿\begin{tikzpicture}[thick,scale=1.0,rotate=0]
+
+\newcommand{\pbaseone}{5}
+\newcommand{\pbasetwo}{3}
+\newcommand{\pheight}{5}
+
+
+\draw
+  (0, 0)
+  --++ (1.5, 0) arc [start angle=0,end angle=45,radius=1.5,]
+;
+
+
+\draw [thick]
+  (0, 0)
+  --++ (\pbaseone + \pbasetwo, 0) node [midway, below] {$a$}
+  --++ (-\pbasetwo, \pheight) node [midway, above right] {$b$}
+  -- (0, 0) node [midway, above left] {$c$}
+;
+
+\draw (0.8, 0) node [above] {$\beta$};
+
+\draw [thin, red]
+  (\pbaseone, 0)
+  --++ (0, \pheight) node [midway, below left] {$m$} node [midway, below right] {$= sin \beta$}
+;
+
+\draw [thin, red]
+  (\pbaseone, 0.5)
+  --++ (-0.5, 0)
+  --++ (0, -0.5)
+;
+
+\end{tikzpicture}[thick,scale=1.0,rotate=0]

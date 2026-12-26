@@ -1,0 +1,68 @@
+﻿\begin{tikzpicture}[thick,scale=1.0,rotate=0]
+
+\newcommand{\pbaseone}{5}
+\newcommand{\pbasetwo}{2}
+\newcommand{\pheight}{5}
+
+
+\draw
+  (0, 0)
+  --++ (1.6, 0) arc [start angle=0,end angle=45,radius=1.6,]
+;
+
+\draw
+  (\pbaseone + \pbasetwo, 0)
+  --++ (-1.3, 0) arc [start angle=180,end angle=111.8014,radius=1.3,] % gamma = 68.1986
+;
+
+\draw
+  (\pbaseone - \pbasetwo, 0)
+  --++ (1.3, 0) arc [start angle=0,end angle=180,radius=1.3,] 
+;
+
+
+%\draw
+%  (\pbaseone, \pheight - 1.5)
+%  arc [start angle=270, end angle=225, radius=1.5] 
+%;
+%\draw
+%  (\pbaseone, \pheight - 1.5)
+%  arc [start angle=270, end angle=291.8014, radius=1.5]
+%;
+
+
+\draw [thick]
+  (0, 0) node [below] {$B$}
+  --++ (\pbaseone + \pbasetwo, 0) node [below] {$C_2$ }% node [midway, below] {$a$}
+  --++ (-\pbasetwo, \pheight) node [midway, right] {$b = 5.4$} node [above] {$A$}% b = 5.3852
+  -- (0, 0) node [midway, above left] {$c = 7$} % c = 7.0711
+;
+
+\draw [thick]
+  (\pbaseone - \pbasetwo, 0) node [below] {$C_1$}
+  --++ (\pbasetwo, \pheight) node [midway, right] {$b$}
+; 
+
+\draw (1, -0.1) node [above] {$\beta$=45°}; % beta = 45*
+
+\draw (\pbaseone + \pbasetwo - 0.7, 0) node [above] {$\gamma$};
+
+\draw (\pbaseone - \pbasetwo + 0.7, 0) node [above] {$\gamma$};
+
+\draw (\pbaseone - \pbasetwo - 0.6, -0.1) node [above] {180°-$\gamma$};
+
+\draw [thin, color=red]
+  (\pbaseone, 0)
+  --++ (0, \pheight) node [midway, right] {$m$}
+;
+
+\draw [thin, color=red]
+  (\pbaseone + 0.4, 0)
+  --++ (0, 0.4)
+  --++ (-0.4, 0)
+;
+
+% \draw (\pbaseone, \pheight - 0.6) node [below] {$\alpha$}; % alpha = 66.8014
+
+
+\end{tikzpicture}[thick,scale=1.0,rotate=0]

@@ -1,0 +1,71 @@
+﻿\begin{tikzpicture}[thick,scale=1.0,rotate=0]
+
+\newcommand{\pcoord}{5.2}
+
+\newcommand{\pa}{4}
+\newcommand{\pb}{3}
+\newcommand{\pc}{5}
+
+\coordinate (A) at (0, 0);
+\coordinate (B) at (\pa, 0);
+\coordinate (C) at (\pa, \pb);
+
+\coordinate (D) at (-\pb, \pa);
+\coordinate (E) at (-\pb, 0);
+
+% central angle \beta
+\filldraw[fill=orange!20,draw=orange!50!black]
+  (0,0)
+   -- (15mm,0mm) arc [start angle=0, end angle=126.87, radius=15mm]
+  -- cycle;
+
+% central angle \alpha
+\filldraw[fill=green!20,draw=green!50!black]
+  (0,0)
+   -- (13mm,0mm) arc [start angle=0, end angle=36.87, radius=13mm]
+  -- cycle;
+
+
+% coord system + unit circle
+\draw [<->] (-\pcoord,0) -- (\pcoord,0) node[right] {$x$};
+\draw [<->] (0,-\pcoord) -- (0,\pcoord)node[above] {$y$};
+\draw
+  (A) circle [radius = \pc];
+
+
+%
+% triangle for angle \alpha
+%
+
+\draw
+  (A)
+   -- (B) node[midway,below]{cos($\alpha$)}
+   -- (C) node[midway,right]{sin($\alpha$)}
+   -- (A) node[midway,above left]{1}
+  -- cycle;
+
+\draw [->] (A) -- (C);
+
+\draw (0.5, 0) node [above right] {$\alpha$};
+
+\draw (C) node [above right] {\big(cos($\alpha$), sin($\alpha$)\big)};
+
+
+%
+% triangle for angle \beta
+%
+\draw
+  (A)
+   -- (D) node[midway,above right]{1}
+   -- (E) node[midway,left]{sin($\beta$)}
+   -- (A) node[midway,below]{cos($\beta$)}
+  -- cycle;
+
+\draw [->] (A) -- (D);
+
+\draw (0.35, 0.7) node [above] {$\beta$};
+
+\draw (D) node [above left] {\big(cos($\beta$), sin($\beta$)\big)};
+
+
+\end{tikzpicture}

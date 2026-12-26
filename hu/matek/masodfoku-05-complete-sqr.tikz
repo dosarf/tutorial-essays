@@ -1,0 +1,47 @@
+﻿\begin{tikzpicture}[domain=-1.2:3.2]
+  \draw[very thin, color=gray] (-4.2,-2.2) grid (2.2,7.6);
+
+  \draw[->] (-4.1,0) -- (2.3,0) node[right] {$x$};
+  \draw[->] (0,-2.1) -- (0,7.5) node[above] {$y$};
+
+  \draw[
+    <->,
+    thick,
+    domain=-2.2:2.2,
+    color=black
+  ]
+  plot (\x,{ \x * \x })
+  node[right] {$f(x)$}
+  ;
+
+  \draw[
+    <->,
+    thick,
+    domain=-4.2:0.2,
+    color=red
+  ]
+  plot (\x,{ (\x+2) * (\x+2) })
+  node[right] {$g(x)$}
+  ;
+
+  \draw[
+    <->,
+    thick,
+    domain=-4.2:0.2,
+    color=blue
+  ]
+  plot (\x,{ (\x+2) * (\x+2) - 1 })
+  node[right] {$h(x)$}
+  ;
+
+  \draw[
+    <->,
+    thick,
+    domain=-4.2:0.2,
+    color=green
+  ]
+  plot (\x,{ 2*(\x+2) * (\x+2) - 2 })
+  node[right] {$i(x)$}
+  ;
+
+\end{tikzpicture}

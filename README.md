@@ -1,2 +1,6 @@
-# tutorial-essays
-Tutorial essays on all sorts of topics.
+## .MD to .PDF
+
+```
+sudo apt install pandoc texlive
+pandoc foo.md -o foo.pdf
+```

@@ -1,0 +1,43 @@
+﻿\begin{tikzpicture}[thick,scale=1.0,rotate=0]
+
+\newcommand{\pbaseone}{5}
+\newcommand{\pbasetwo}{6}
+\newcommand{\pheight}{5}
+
+
+\draw
+  (0, 0)
+  --++ (1.5, 0) arc [start angle=0,end angle=45,radius=1.5,]
+;
+
+\draw
+  (\pbaseone + \pbasetwo, 0)
+  --++ (-1.5, 0) arc [start angle=180,end angle=140.1944,radius=1.5,] % gamma = 39.8056*
+;
+
+\draw
+  (\pbaseone, \pheight - 1.5)
+  arc [start angle=270, end angle=225, radius=1.5]
+;
+\draw
+  (\pbaseone, \pheight - 1.5)
+  arc [start angle=270, end angle=320.1944, radius=1.5]
+;
+
+
+\draw [thick]
+  (0, 0)
+  --++ (\pbaseone + \pbasetwo, 0) node [midway, below] {$a = 11$}
+  --++ (-\pbasetwo, \pheight) node [midway, above right] {$b$} % b = 7.8104
+  -- (0, 0) node [midway, above left] {$c = 7$} % c = 7.0711
+;
+
+\draw (1, 0) node [above] {$\beta$}; % beta = 45*
+
+\draw (\pbaseone + \pbasetwo - 0.9, 0) node [above] {$\gamma$};
+
+\draw (\pbaseone, \pheight - 0.4) node [below] {$\alpha=$}; % alpha = 95.1944*
+\draw (\pbaseone, \pheight - 0.8) node [below] {95°}; % alpha = 95.1944*
+
+
+\end{tikzpicture}[thick,scale=1.0,rotate=0]

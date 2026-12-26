@@ -1,0 +1,79 @@
+﻿\begin{tikzpicture}[thick,scale=1.0,rotate=0]
+
+\newcommand{\pl}{5}
+
+\newcommand{\pthirty}{2.5}
+\newcommand{\pfortyfive}{3.5355}
+\newcommand{\psixty}{4.3301}
+
+
+\draw
+  (0, 0)
+  -- (\pl, 0) arc [start angle=0, end angle=90, radius=\pl]
+;
+
+
+% 0
+\draw [->, thick]
+  (0, 0)
+  --++ (\pl, 0)node [right] {0°}
+;
+\draw (\pl, -0.1) node [below] {1};
+\draw (-0.1, 0) node [left] {0};
+
+
+% 30
+\draw[draw=blue]
+  (\psixty, 0)
+  --++ (0, \pthirty);
+\draw[draw=orange]
+  (0, \pthirty)
+  --++ (\psixty, 0);
+\draw [->, thick]
+  (0, 0)
+  --++ (\psixty, \pthirty) node [right] {30°}
+;
+\draw (\psixty, -0.1) node [below] {$\frac{\sqrt{3}}{2}$};
+\draw (-0.1, \pthirty) node [left] {$\frac{1}{2}$};
+
+
+% 45
+\draw[draw=blue]
+  (\pfortyfive, 0)
+  --++ (0, \pfortyfive);
+\draw[draw=orange]
+  (0, \pfortyfive)
+  --++ (\pfortyfive, 0);
+\draw [->, thick]
+  (0, 0)
+  --++ (\pfortyfive, \pfortyfive) node [above right] {45°}
+;
+\draw (\pfortyfive, -0.1) node [below] {$\frac{\sqrt{2}}{2}$};
+\draw (-0.1, \pfortyfive) node [left] {$\frac{\sqrt{2}}{2}$};
+
+
+% 60
+\draw[draw=blue]
+  (\pthirty, 0)
+  --++ (0, \psixty);
+\draw[draw=orange]
+  (0, \psixty)
+  --++ (\pthirty, 0);
+\draw [->, thick]
+  (0, 0)
+  --++ (\pthirty, \psixty) node [above right] {60°}
+;
+\draw (\pthirty, -0.1) node [below] {$\frac{1}{2}$};
+\draw (-0.1, \psixty) node [left] {$\frac{\sqrt{3}}{2}$};
+
+% 90
+\draw [->, thick]
+  (0, 0)
+  --++ (0, \pl) node [above] {90°}
+;
+\draw (0, -0.1) node [below] {0};
+\draw (-0.1, \pl) node [left] {1};
+
+
+
+\end{tikzpicture}

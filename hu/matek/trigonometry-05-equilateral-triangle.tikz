@@ -1,0 +1,63 @@
+﻿\begin{tikzpicture}[thick,scale=1.0,rotate=0]
+
+\newcommand{\pl}{3}
+\newcommand{\ph}{5.1962}
+
+\coordinate (A) at (-\pl, 0);
+\coordinate (B) at (\pl, 0);
+\coordinate (C) at (0, \ph);
+\coordinate (M) at (0, 0);
+
+%
+% equliateral triangle
+%
+\draw
+  (A)
+   -- (B)
+   -- (C) node[midway,above right]{1}
+   -- (A) node[midway,above left]{1}
+  -- cycle;
+
+\draw [thin, red]
+  (M)
+  -- (C) node [midway, below left] {$m$}
+  node [midway, below right] {$\frac{\sqrt{3}}{2}$}
+;
+
+\draw
+  (A)
+  --++ (1.5, 0) arc [start angle=0, end angle=60, radius=1.5]
+ -- cycle;
+
+\draw
+  (B)
+  --++ (-1.5, 0) arc [start angle=180, end angle=120, radius=1.5]
+ -- cycle;
+
+\draw
+  (0, \ph - 1.8) arc [start angle=270, end angle=300, radius=1.8]
+;
+
+\draw
+  (0, \ph - 1.8) arc [start angle=270, end angle=240, radius=1.8]
+;
+
+\draw [thin, red]
+  (M)
+  --++ (0.6, 0.0)
+  --++ (0.0, 0.6)
+  --++ (-0.6, 0.0)
+;
+
+\draw (A) + (0.5, 0.2) node [above right] {60°};
+
+\draw (B) + (-0.5, 0.2) node [above left] {60°};
+
+\draw (A) + (2, 0) node [below ] {$\frac{1}{2}$};
+
+\draw (B) + (-2, 0) node [below] {$\frac{1}{2}$};
+
+\draw (C) + (0, -1.4) node [right] {30°};
+\draw (C) + (0, -1.4) node [left] {30°};
+
+\end{tikzpicture}

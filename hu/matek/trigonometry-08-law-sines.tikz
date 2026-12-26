@@ -1,0 +1,88 @@
+﻿\begin{tikzpicture}[thick,scale=1.0,rotate=0]
+
+\newcommand{\pbaseone}{5}
+\newcommand{\pbasetwo}{3}
+\newcommand{\pheight}{5}
+
+\newcommand{\pnormal}{0.5}
+
+\newcommand{\pnormalone}{0.353553}
+\newcommand{\pmcx}{4}
+\newcommand{\pmcy}{4}
+
+\newcommand{\pnormaltwounit}{0.085749}
+\newcommand{\pmbx}{5.8824}
+\newcommand{\pmby}{3.5294}
+
+\newcommand{\pangleradius}{1.3}
+
+% m_a
+\draw [thin, red]
+  (\pbaseone, 0)
+  --++ (0, \pheight) node [midway, below left] {$m_a$}
+;
+\draw [thin, red]
+  (\pbaseone - \pnormal, 0)
+  --++ (0, \pnormal)
+  --++ (\pnormal, 0)
+;
+
+% m_c
+\draw [thin, red]
+  (\pbaseone + \pbasetwo, 0)
+  -- (\pmcx, \pmcy) node [midway, below] {$m_c$}
+;
+
+\draw [thin, red]
+  (\pmcx - \pnormalone, \pmcy - \pnormalone)
+  --++ (\pnormalone, -\pnormalone)
+  --++ (\pnormalone, \pnormalone)
+;
+
+
+% m_b
+\draw [thin, red]
+  (0, 0)
+  -- (\pmbx, \pmby) node [midway, below right] {$m_b$}
+;
+
+\draw [thin, red]
+  (\pmbx -5*\pnormaltwounit, \pmby -3*\pnormaltwounit)
+  --++ (3*\pnormaltwounit, -5*\pnormaltwounit)
+  --++ (5*\pnormaltwounit, 3*\pnormaltwounit)
+;
+
+
+
+\draw
+  (0, 0)
+  --++ (\pangleradius, 0) arc [start angle=0,end angle=45,radius=\pangleradius,]
+;
+
+\draw
+  (\pbaseone + \pbasetwo, 0)
+  --++ (-\pangleradius, 0) arc [start angle=180,end angle=120.9638,radius=\pangleradius,]
+;
+
+
+\draw
+  (\pbaseone - 0.7071 * \pangleradius, \pheight  - 0.7071 * \pangleradius)
+  arc [start angle=225, end angle=300.9638, radius=\pangleradius,]
+;
+
+
+\draw [thick]
+  (0, 0)
+  --++ (\pbaseone + \pbasetwo, 0) node [midway, below] {$a$}
+  --++ (-\pbasetwo, \pheight) node [midway, above right] {$b$}
+  -- (0, 0) node [midway, above left] {$c$}
+;
+
+\draw (0.8, 0) node [above] {$\beta$};
+
+\draw (\pbaseone + \pbasetwo - 0.7, 0) node [above] {$\gamma$};
+
+\draw (\pbaseone - 0	.1, \pheight - 0.5) node [below] {$\alpha$};
+
+
+\end{tikzpicture}[thick,scale=1.0,rotate=0]

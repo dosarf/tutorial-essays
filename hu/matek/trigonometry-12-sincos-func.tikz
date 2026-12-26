@@ -1,0 +1,54 @@
+﻿\begin{tikzpicture}[domain=-pi:pi,xscale=2/pi]
+
+  % limits
+  \newcommand{\xa}{ -pi-0.3}
+  \newcommand{\xb}{3*pi+0.4}
+  \newcommand{\ya}{-1.8}
+  \newcommand{\yb}{ 2.2}
+  \newcommand{\N}{100} % number of points
+
+
+  % axes & grid
+  \draw[xstep=pi/2,very thin, color=gray]
+    (\xa,\ya) grid (\xb,\yb);
+  \draw[->]
+    (\xa,0) -- (\xb,0)
+    node[right] {$x$};
+  \draw[->]
+    (0,\ya) -- (0,\yb)
+    node[left] {$y$};
+
+
+  % ticks
+  \draw[] % x
+  	node[below,scale=0.9] at ( -pi,   0) {90°}
+  	node[below,scale=0.9] at ( -pi/2, 0) {-45°}
+  	node[below,scale=0.9] at (     0, 0) {0°}
+  	node[below,scale=0.9] at (  pi/2, 0) {-45°}
+  	node[below,scale=0.9] at (  pi,   0) {90°}
+  	node[below,scale=0.9] at (3*pi/2, 0) {135°}
+  	node[below,scale=0.9] at (2*pi,   0) {180°}
+  	node[below,scale=0.9] at (5*pi/2, 0) {225°}
+  	node[below,scale=0.9] at (3*pi,   0) {270°};
+
+\draw[]
+  node[left, scale=0.9] at (0, 1) {1}
+  node[left, scale=0.9] at (0, -1) {-1}
+;
+
+  
+  % functions
+  \newcommand{\ea}{0.28}
+  \newcommand{\eb}{0.26}
+
+
+  \draw[color=blue,samples=\N,domain=\xa:\xb] % SIN
+    plot(\x,{sin(\x r)}) % r for radians
+    node[above right] at (5*pi/2,1) {$\sin(x)$};
+  \draw[color=red,samples=\N,domain=\xa:\xb] % COS
+    plot(\x,{cos(\x r)})
+    node[above left] at (2*pi,1) {$\cos(x)$};
+
+
+
+\end{tikzpicture}

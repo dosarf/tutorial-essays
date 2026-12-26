@@ -1,0 +1,107 @@
+﻿\begin{tikzpicture}[thick,scale=1.0,rotate=10]
+
+\newcommand{\pba}{8}
+\newcommand{\pbb}{6}
+\newcommand{\pbc}{10}
+
+\newcommand{\pa}{4}
+\newcommand{\pb}{3}
+\newcommand{\pc}{5}
+
+\coordinate (A) at (0, 0);
+\coordinate (B) at (0 + 2*\pa, 0);
+\coordinate (C) at (0 + 2*\pa, 0 + 2*\pb);
+
+
+\coordinate (D) at (10, -2);
+\coordinate (E) at (10 + \pa, -2);
+\coordinate (F) at (10 + \pa, -2 + \pb);
+
+
+\coordinate (G) at (9, 2);
+\coordinate (H) at (9 + 1.2*\pa, 2);
+\coordinate (I) at (9 + 1.2*\pa, 2 + 1.2*\pb);
+
+
+%
+% bigtriangle
+%
+\filldraw[fill=green!20,draw=green!50!black]
+  (A)
+   --++ (2.6,0) arc [start angle=0, end angle=36.87, radius=2.6]
+  -- cycle;
+
+\draw
+  (A)
+   -- (B) node[midway,below]{$b$}
+   -- (C) node[midway,right]{$a$}
+   -- (A) node[midway,above left]{$c$}
+  -- cycle;
+
+\draw
+  (B)
+  --++ (0, 0.7) 
+  --++ (-0.7, 0)
+  --++ (0, -0.7)
+  ;
+
+\draw (A) + (1.2, 0.3) node [above right] {$\alpha$};
+
+
+%
+% unit triangle
+%
+
+% central angle \alpha
+\filldraw[fill=green!20,draw=green!50!black]
+  (D)
+   --++ (1.3,0) arc [start angle=0, end angle=36.87, radius=1.3]
+  -- cycle;
+
+
+\draw
+  (D)
+   -- (E) node[midway,below]{$\cos(\alpha)$}
+   -- (F) node[midway,right]{$\sin(\alpha)$}
+   -- (D) node[midway,above left]{1}
+  -- cycle;
+
+\draw
+  (E)
+  --++ (0, 0.7) 
+  --++ (-0.7, 0)
+  --++ (0, -0.7)
+  ;
+
+\draw (D) + (0.5, 0.1) node [above right] {$\alpha$};
+
+
+%
+% othertriangle
+%
+
+% central angle \alpha
+\filldraw[fill=green!20,draw=green!50!black]
+  (G)
+   --++ (1.3,0) arc [start angle=0, end angle=36.87, radius=1.3]
+  -- cycle;
+
+
+\draw
+  (G)
+   -- (H) node[midway,below]{$b'$}
+   -- (I) node[midway,right]{$a'$}
+   -- (G) node[midway,above left]{$c'$}
+  -- cycle;
+
+\draw
+  (H)
+  --++ (0, 0.7) 
+  --++ (-0.7, 0)
+  --++ (0, -0.7)
+  ;
+
+\draw (G) + (0.5, 0.1) node [above right] {$\alpha$};
+
+
+\end{tikzpicture}

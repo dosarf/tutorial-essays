@@ -1,0 +1,11 @@
+﻿\begin{tikzpicture}[domain=-2.0:3.0]
+  \draw[very thin, color=gray] (-2.2,-1.0) grid (2.2,6.6);
+
+  \draw[->] (-2.1,0) -- (2.1,0) node[right] {$x$};
+  \draw[->] (0,-0.6) -- (0,6.5) node[above] {$y$};
+
+  \draw[<->, thick, domain=-2:2, color=black]    plot (\x,{\x*\x}) node[right] {$f(x)$};
+  \draw[<->, thick, domain=-2:2, color=red]    plot (\x,{({\x*\x} + 2)}) node[right] {$g(x)$};
+  \draw[<->, thick, domain=-2:2, color=blue]    plot (\x,{({\x*\x} -1 )}) node[right] {$h(x)$};
+
+\end{tikzpicture}

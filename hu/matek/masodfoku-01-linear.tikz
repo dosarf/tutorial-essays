@@ -1,0 +1,10 @@
+﻿\begin{tikzpicture}[domain=-0.7:0.3]
+
+  \draw[very thin, color=gray] (-0.8,-1.5) grid (2.6,5.4);
+
+  \draw[->] (-0.7,0) -- (2.7,0) node[right] {$x$};
+  \draw[->] (0,-1.2) -- (0,5.9) node[above] {$y$};
+
+  \draw[thick, color=red]    plot (\x,{6*\x+3})  node[right] {$f(x) =6x+3$};
+
+\end{tikzpicture}

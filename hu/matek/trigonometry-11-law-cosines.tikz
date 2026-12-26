@@ -1,0 +1,34 @@
+﻿\begin{tikzpicture}[thick,scale=1.0,rotate=0]
+
+\newcommand{\pa}{3}
+\newcommand{\pc}{3}
+
+
+\draw
+  (1.7, 0) arc [start angle=0, end angle=26.5651, radius=1.7];
+
+
+\draw [thick]
+  (0, 0)
+  --++ (\pa, 0) node [midway, below] {$a$}
+  --++(\pc, \pc) node [midway, below right] {$c$}
+  -- (0, 0) node [midway, above left] {$b$}
+  -- cycle
+;
+
+\draw (1.3, 0) node [above] {$\gamma$};
+
+\draw [red]
+  (\pa, 0)
+  --++ (\pc, 0) node [midway, below] {$b \cos(\gamma)  - a$}
+  --++ (0, \pc) node [midway, right] {$b \sin(\gamma)$}
+;
+
+\draw [red]
+  (\pa + \pc - 0.5, 0)
+  --++ (0, 0.5)
+  --++ (0.5, 0)
+;
+
+
+\end{tikzpicture}[thick,scale=1.0,rotate=10]
