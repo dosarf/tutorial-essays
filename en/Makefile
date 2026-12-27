@@ -1,7 +1,4 @@
-PDFS := interface-class-object.pdf \
-	managing-resources.pdf \
-	interface-class-object.pdf \
-	odd-nuggets-sw-testing.pdf
+PDFS := $(shell ls *.md | sed -e s/.md/.pdf/)
 
 
 all: $(PDFS)
@@ -15,5 +12,4 @@ all: $(PDFS)
 
 
 clean:
-	# rm *.pdf
-	rm *.svg
+	rm *.pdf

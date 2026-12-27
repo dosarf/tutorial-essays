@@ -1,7 +1,4 @@
-PDFS := egyenletrendszerek.pdf \
-	masodfoku.pdf \
-	trigonometry.pdf \
-	notable-numbers.pdf
+PDFS := $(shell ls *.md | sed -e s/.md/.pdf/)
 
 
 SVGS := $(shell ls *.eps | sed -e s/.eps/.svg/)
@@ -22,5 +19,5 @@ all: $(SVGS) $(PDFS)
 
 
 clean:
-	# rm *.pdf
+	rm *.pdf
 	rm *.svg
